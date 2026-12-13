@@ -104,13 +104,6 @@ I'm continuously working towards that goal through programming, hands-on labs, t
 
 ---
 
-## 📊 GitHub Statistics
-
-\<p>   \<img src="[https://github-readme-stats.vercel.app/api?username=tusharhagawane83&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=tusharhagawane83\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" /> \</p>
-
-\<p>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tusharhagawane83&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=tusharhagawane83\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
-
----
 
 ### 💬 Connect With Me
 
