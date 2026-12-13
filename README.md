@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./assets/banner.png"
+       alt="Cybersecurity learning journey"
+       width="100%">
+</p>
+
 # Hi, I'm Tushar 👋
 
 ### Aspiring Cybersecurity Professional | Security Enthusiast | Developer in Progress
